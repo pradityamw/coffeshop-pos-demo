@@ -1,0 +1,19 @@
+{
+  "name": "coffeepos-pro",
+  "version": "1.0.0",
+  "description": "Modern Coffee Shop Point of Sale System built with HTML, CSS, and Vanilla JavaScript.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server ./ -p 3000",
+    "start": "npx -y http-server ./ -p 3000"
+  },
+  "keywords": [
+    "pos",
+    "coffee-shop",
+    "cashier",
+    "vanilla-js",
+    "localstorage"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}

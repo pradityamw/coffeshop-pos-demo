@@ -1,0 +1,81 @@
+/* Reports & Order History Styles */
+
+.reports-filter-bar {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.filter-inputs-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.reports-charts-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 992px) {
+  .reports-charts-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.export-btn-group {
+  display: flex;
+  gap: 12px;
+}
+
+/* Receipt Details Drawer Modal styles */
+.invoice-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.invoice-detail-title {
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.invoice-detail-val {
+  font-weight: 700;
+  color: var(--text-main);
+  text-align: right;
+}
+
+.invoice-detail-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  border-top: 1px solid var(--border-color);
+  font-size: 13px;
+}
+
+.invoice-detail-items-table th {
+  padding: 10px 0;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+
+.invoice-detail-items-table td {
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--border-color);
+  color: var(--text-main);
+}

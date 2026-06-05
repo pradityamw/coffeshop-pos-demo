@@ -1,0 +1,103 @@
+/* CSS Theme variables for CoffeePOS Pro */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Font Family */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  
+  /* Coffee HSL Color Palette (Light Mode Default) */
+  --hue-brand: 28;     /* Warm Coffee Bronze Hue */
+  --hue-success: 142;  /* Green Mint Hue */
+  --hue-warning: 38;   /* Amber warning Hue */
+  --hue-danger: 0;     /* Red Coral Hue */
+  --hue-info: 215;     /* Slate Blue Hue */
+
+  /* Light Theme Colors */
+  --background-raw: 30 20% 98%;
+  --bg-app: hsl(var(--background-raw));
+  --bg-card: hsl(0 0% 100%);
+  --bg-sidebar: hsl(30 20% 96%);
+  --bg-sidebar-hover: hsl(30 15% 91%);
+  --bg-hover: hsl(30 10% 95%);
+  --bg-active: hsl(var(--hue-brand) 30% 90%);
+  --bg-muted: hsl(30 10% 93%);
+  
+  --border-color: hsl(30 10% 88%);
+  --border-focus: hsl(var(--hue-brand) 60% 45%);
+
+  --text-main: hsl(28 30% 15%);
+  --text-muted: hsl(28 10% 45%);
+  --text-inverse: hsl(0 0% 100%);
+
+  /* Accent Colors */
+  --color-primary: hsl(var(--hue-brand) 55% 38%);       /* Rich Coffee Brown */
+  --color-primary-hover: hsl(var(--hue-brand) 55% 28%);
+  --color-primary-light: hsl(var(--hue-brand) 40% 93%);
+  --color-primary-rgb: 140, 98, 57;
+
+  --color-success: hsl(var(--hue-success) 65% 36%);
+  --color-success-light: hsl(var(--hue-success) 60% 94%);
+  --color-warning: hsl(var(--hue-warning) 90% 40%);
+  --color-warning-light: hsl(var(--hue-warning) 80% 94%);
+  --color-danger: hsl(var(--hue-danger) 75% 50%);
+  --color-danger-light: hsl(var(--hue-danger) 70% 95%);
+  --color-info: hsl(var(--hue-info) 70% 45%);
+  --color-info-light: hsl(var(--hue-info) 60% 94%);
+
+  /* UI Tokens */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 2px 6px rgba(140, 98, 57, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 8px 20px rgba(140, 98, 57, 0.06), 0 2px 6px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 16px 36px rgba(140, 98, 57, 0.09), 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-focus: 0 0 0 4px hsla(var(--hue-brand), 55%, 38%, 0.15);
+
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 80px;
+  --header-height: 70px;
+}
+
+/* Dark Theme overrides class */
+[data-theme="dark"] {
+  --background-raw: 28 12% 10%;
+  --bg-app: hsl(var(--background-raw));
+  --bg-card: hsl(28 10% 13%);
+  --bg-sidebar: hsl(28 10% 11%);
+  --bg-sidebar-hover: hsl(28 10% 16%);
+  --bg-hover: hsl(28 8% 18%);
+  --bg-active: hsl(var(--hue-brand) 30% 22%);
+  --bg-muted: hsl(28 8% 18%);
+  
+  --border-color: hsl(28 8% 20%);
+  --border-focus: hsl(var(--hue-brand) 60% 55%);
+
+  --text-main: hsl(28 10% 92%);
+  --text-muted: hsl(28 8% 65%);
+  --text-inverse: hsl(28 10% 8%);
+
+  /* Accent modifications for readability in dark mode */
+  --color-primary: hsl(var(--hue-brand) 55% 55%);
+  --color-primary-hover: hsl(var(--hue-brand) 55% 65%);
+  --color-primary-light: hsl(var(--hue-brand) 30% 18%);
+  
+  --color-success: hsl(var(--hue-success) 65% 50%);
+  --color-success-light: hsl(var(--hue-success) 50% 15%);
+  --color-warning: hsl(var(--hue-warning) 90% 55%);
+  --color-warning-light: hsl(var(--hue-warning) 80% 16%);
+  --color-danger: hsl(var(--hue-danger) 80% 60%);
+  --color-danger-light: hsl(var(--hue-danger) 70% 16%);
+  --color-info: hsl(var(--hue-info) 75% 55%);
+  --color-info-light: hsl(var(--hue-info) 60% 18%);
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+}

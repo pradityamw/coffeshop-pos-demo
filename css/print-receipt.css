@@ -1,0 +1,150 @@
+/* Thermal Receipt Stylesheet & Print Media Rules */
+
+/* Default: Hide the print area on screen display */
+#receipt-print-area {
+  display: none;
+}
+
+/* Print Specific Rules */
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  /* Hide all main application containers */
+  #app-container,
+  .modal-overlay,
+  #toast-container,
+  ::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  body, html {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: 'Courier New', Courier, monospace !important;
+    font-size: 12px !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* Show and format the receipt print area */
+  #receipt-print-area {
+    display: block !important;
+    margin: 0 auto !important;
+    padding: 15px 10px !important;
+    background-color: #ffffff !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Width based layouts for 58mm vs 80mm rolls */
+  #receipt-print-area.width-58mm {
+    width: 58mm !important;
+    max-width: 58mm !important;
+  }
+
+  #receipt-print-area.width-80mm {
+    width: 80mm !important;
+    max-width: 80mm !important;
+  }
+}
+
+/* Preview Area inside the Modal (Screen Display only) */
+.receipt-preview-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Prevents receipt paper from stretching to container height */
+  background-color: var(--bg-hover);
+  padding: 24px;
+  border-radius: var(--radius-md);
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+}
+
+.receipt-preview-paper {
+  background-color: #ffffff;
+  color: #000000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  padding: 18px;
+  line-height: 1.4;
+  transition: width var(--transition-normal);
+}
+
+.receipt-preview-paper.width-58mm {
+  width: 220px; /* Simulated 58mm scale on screen */
+}
+
+.receipt-preview-paper.width-80mm {
+  width: 320px; /* Simulated 80mm scale on screen */
+}
+
+/* Common Receipt elements (Preview & Print) */
+.receipt-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.receipt-logo-placeholder {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.receipt-logo-img {
+  max-width: 60px;
+  max-height: 60px;
+  object-fit: contain;
+  margin-bottom: 6px;
+}
+
+.receipt-shop-name {
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.receipt-divider {
+  border-top: 1px dashed #000000;
+  margin: 8px 0;
+}
+
+.receipt-metadata {
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.receipt-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.receipt-items-table td {
+  padding: 3px 0;
+  vertical-align: top;
+}
+
+.receipt-summary-block {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.receipt-summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 0;
+}
+
+.receipt-summary-row.bold {
+  font-weight: 700;
+}
+
+.receipt-footer {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 11px;
+}
